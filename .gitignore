@@ -1,0 +1,36 @@
+# Laravel Core – exclude backend logic
+/app/
+/bootstrap/
+/routes/
+/database/
+/lang/
+/resources/
+/tests/
+
+# Build & Cache
+/node_modules
+/vendor
+/public/build
+/public/hot
+/public/storage
+/.phpunit.cache
+/.phpunit.result.cache
+
+# Sensitive Config
+.env
+.env.backup
+.env.production
+/storage/*.key
+composer.lock
+package-lock.json
+
+# IDEs & OS
+/.fleet
+/.idea
+/.vscode
+.DS_Store
+npm-debug.log
+yarn-error.log
+
+# Your Media/Assets
+/public/assets/
